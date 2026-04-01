@@ -1,110 +1,58 @@
-# Concept Website
+# Aybike Pilates Studio — Concept Website
 
-A modern, bilingual (Turkish/English) concept website for a pilates studio. Built with SvelteKit, Svelte 5, and Tailwind CSS v4. Features a single-page layout with smooth scroll navigation, interactive components, and full mobile responsiveness.
+A concept landing page for a fictional pilates studio, built as a portfolio project to practice front-end development with SvelteKit.
 
----
-
-## Technologies Used
-
-| Technology | Version |
-|---|---|
-| SvelteKit | 2.x |
-| Svelte | 5.x |
-| Tailwind CSS | 4.x |
-| Vite | 7.x |
-| JavaScript (ES6+) | — |
+**Live site:** [concept-website-phi.vercel.app](https://concept-website-phi.vercel.app/)
 
 ---
 
-## Features
+## What this project is
 
-- Bilingual UI (Turkish / English) with localStorage persistence
-- Responsive, mobile-first design
-- Scroll-triggered reveal animations
-- Interactive cross-linking between sections (services ↔ instructors ↔ schedule)
-- Contact form that pre-fills a WhatsApp message
-- Accessible: ARIA labels, semantic HTML, `prefers-reduced-motion` support
+This is a single-page website for a made-up pilates studio called Aybike Pilates Studio. It's not a real business — I built it to practice designing and building a complete landing page from scratch.
+
+The idea was to pick a realistic use case (a local studio website), design something that looks like it could actually be used, and build it cleanly. It also gave me a chance to work with SvelteKit properly for the first time.
 
 ---
 
-## Folder Structure
+## What I focused on
 
-```
-src/
-├── app.css                  # Global styles, Tailwind theme, animations
-├── lib/
-│   ├── actions/
-│   │   └── scrollReveal.js  # IntersectionObserver scroll-reveal action
-│   ├── assets/
-│   │   └── favicon.svg
-│   ├── components/
-│   │   ├── About.svelte
-│   │   ├── Contact.svelte
-│   │   ├── FAQ.svelte
-│   │   ├── Footer.svelte
-│   │   ├── Hero.svelte
-│   │   ├── Instructors.svelte
-│   │   ├── Navbar.svelte
-│   │   ├── Pricing.svelte
-│   │   ├── Services.svelte
-│   │   ├── Timetable.svelte
-│   │   └── WhatsAppButton.svelte
-│   ├── data/
-│   │   └── site.js          # All content data (instructors, services, pricing, schedule, FAQs)
-│   ├── i18n/
-│   │   └── index.js         # TR/EN translation system with helper functions
-│   └── stores/
-│       ├── crosslink.svelte.js  # Cross-section highlight state
-│       └── lang.svelte.js       # Language toggle store
-├── routes/
-│   ├── +layout.svelte       # Root layout
-│   └── +page.svelte         # Main page — assembles all sections
-static/
-└── images/stock/            # Stock images for classes and instructors
-```
+- **UI/UX** — keeping the design soft, consistent, and easy to navigate
+- **Responsive design** — it works on mobile, tablet, and desktop without feeling cramped or broken
+- **Clean layout** — sections flow naturally, spacing is intentional
+- **Code structure** — components are small and focused, data is centralised in one file, translations are handled separately
 
 ---
 
-## Getting Started
+## Tech stack
 
-### Prerequisites
+- **SvelteKit** (with Svelte 5 runes)
+- **Tailwind CSS v4** — custom theme with brand colors
+- **Vercel** — for deployment
 
-- Node.js 18+
-- npm
+---
 
-### Install dependencies
+## What I learned
+
+- How SvelteKit projects are structured and how routing works
+- How to build a full landing page section by section and keep it maintainable
+- Making better UI decisions — spacing, contrast, typography, transitions
+- Deploying a project properly and getting it live
+
+---
+
+## Future improvements
+
+If this were a real project, the next steps would be:
+
+- **Real email backend** — the contact form currently opens a mailto link; it would need an actual API
+- **Booking system** — letting users book a class directly from the schedule
+- **CMS integration** — so the studio owner could update content (instructors, prices, schedule) without touching code
+
+---
+
+## Run locally
 
 ```bash
 npm install
-```
-
-### Run development server
-
-```bash
 npm run dev
-```
-
-Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-### Build for production
-
-```bash
-npm run build
-npm run preview
-```
-
----
-
-## Customization
-
-All site content (studio info, instructors, services, pricing, schedule, FAQs) lives in a single file:
-
-```
-src/lib/data/site.js
-```
-
-Translations for both Turkish and English are managed in:
-
-```
-src/lib/i18n/index.js
 ```
