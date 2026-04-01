@@ -1,0 +1,270 @@
+@import 'tailwindcss';
+
+@theme {
+	/* Blush Pink — primary */
+	--color-blush-50: #fdf2f4;
+	--color-blush-100: #fce7eb;
+	--color-blush-200: #f9d0d9;
+	--color-blush-300: #f4a9ba;
+	--color-blush-400: #ec7a96;
+	--color-blush-500: #e04e74;
+	--color-blush-600: #cc2d5a;
+	--color-blush-700: #ab2049;
+	--color-blush-800: #8f1e40;
+	--color-blush-900: #7a1d3b;
+
+	/* Mint Green */
+	--color-mint-50: #f0fdf6;
+	--color-mint-100: #dcfce9;
+	--color-mint-200: #bbf7d4;
+	--color-mint-300: #86efb2;
+	--color-mint-400: #4ade87;
+	--color-mint-500: #22c564;
+	--color-mint-600: #16a34e;
+	--color-mint-700: #15803f;
+	--color-mint-800: #166534;
+	--color-mint-900: #14532b;
+
+	/* Soft Sky Blue */
+	--color-sky-50: #f0f7ff;
+	--color-sky-100: #e0effe;
+	--color-sky-200: #b9dffe;
+	--color-sky-300: #7cc5fd;
+	--color-sky-400: #36a9fa;
+	--color-sky-500: #0c8eeb;
+	--color-sky-600: #0070c9;
+	--color-sky-700: #0159a3;
+	--color-sky-800: #064c86;
+	--color-sky-900: #0b406f;
+
+	/* Lilac / Soft Purple */
+	--color-lilac-50: #faf5ff;
+	--color-lilac-100: #f3e8ff;
+	--color-lilac-200: #e9d5ff;
+	--color-lilac-300: #d8b4fe;
+	--color-lilac-400: #b197fc;
+	--color-lilac-500: #a78bfa;
+	--color-lilac-600: #8b5cf6;
+	--color-lilac-700: #7c3aed;
+	--color-lilac-800: #6d28d9;
+	--color-lilac-900: #5b21b6;
+
+	--font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	@apply text-gray-700 bg-white antialiased;
+}
+
+/* ─── Scrollbar hide (carousel) ────────────────────────── */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ─── Premium card glow (class carousel cards) ─────────── */
+.card-glow {
+	box-shadow:
+		0 1px 4px 0 rgba(0, 0, 0, 0.03),
+		0 0 20px -6px rgba(236, 122, 150, 0.10),
+		0 0 20px -6px rgba(177, 151, 252, 0.07);
+	transition: box-shadow 0.35s ease, border-color 0.35s ease, transform 0.35s ease;
+}
+.card-glow:hover {
+	box-shadow:
+		0 8px 28px -4px rgba(0, 0, 0, 0.07),
+		0 0 0 2px rgba(236, 122, 150, 0.35),
+		0 0 32px -2px rgba(236, 122, 150, 0.22),
+		0 0 32px -4px rgba(177, 151, 252, 0.16),
+		0 0 40px -6px rgba(124, 197, 253, 0.10);
+	border-color: rgba(236, 122, 150, 0.40);
+	transform: translateY(-4px);
+}
+.card-glow:focus-within {
+	box-shadow:
+		0 0 0 2px rgba(236, 122, 150, 0.45),
+		0 0 24px -2px rgba(236, 122, 150, 0.20);
+}
+
+/* ─── Hover edge glow (instructor cards) ──────────────── */
+.hover-glow {
+	transition: box-shadow 0.35s ease, border-color 0.35s ease, transform 0.35s ease;
+}
+.hover-glow:hover {
+	box-shadow:
+		0 6px 24px -4px rgba(0, 0, 0, 0.06),
+		0 0 0 1.5px rgba(236, 122, 150, 0.28),
+		0 0 24px -2px rgba(236, 122, 150, 0.18),
+		0 0 24px -4px rgba(177, 151, 252, 0.12);
+	border-color: rgba(236, 122, 150, 0.35);
+}
+.hover-glow:focus-visible,
+.hover-glow:focus-within {
+	outline: 2px solid rgba(236, 122, 150, 0.55);
+	outline-offset: 2px;
+}
+
+/* ─── Schedule slot hover ─────────────────────────────── */
+.slot-hover {
+	transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+.slot-hover:hover {
+	box-shadow:
+		0 4px 16px -2px rgba(0, 0, 0, 0.05),
+		0 0 0 1.5px rgba(236, 122, 150, 0.24),
+		0 0 16px -2px rgba(236, 122, 150, 0.14);
+	transform: translateY(-1px);
+}
+.slot-hover:focus-visible {
+	outline: 2px solid rgba(236, 122, 150, 0.55);
+	outline-offset: 1px;
+}
+
+/* ─── Class detail modal overlay ─────────────────────── */
+@keyframes modal-backdrop-in {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+@keyframes modal-card-in {
+	from { opacity: 0; transform: scale(0.9) translateY(16px); }
+	to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.modal-backdrop {
+	animation: modal-backdrop-in 0.25s ease-out;
+}
+.modal-card {
+	animation: modal-card-in 0.35s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+/* ─── Highlight glow — uses CSS custom property for instructor color ── */
+@keyframes highlight-pulse {
+	0%, 100% {
+		box-shadow:
+			0 0 0 2.5px var(--hl-color, rgba(236, 122, 150, 0.40)),
+			0 0 24px -2px var(--hl-color, rgba(236, 122, 150, 0.25));
+	}
+	50% {
+		box-shadow:
+			0 0 0 3.5px var(--hl-color, rgba(236, 122, 150, 0.60)),
+			0 0 40px -2px var(--hl-color, rgba(236, 122, 150, 0.40));
+	}
+}
+.highlight-glow {
+	animation: highlight-pulse 1s ease-in-out 5;
+}
+
+/* ─── Schedule slot highlight — instructor-colored ──── */
+@keyframes slot-highlight-pulse {
+	0%, 100% {
+		box-shadow: 0 0 0 2px var(--hl-color, rgba(236, 122, 150, 0.35));
+		background-color: var(--hl-bg, rgba(236, 122, 150, 0.06));
+	}
+	50% {
+		box-shadow: 0 0 0 3px var(--hl-color, rgba(236, 122, 150, 0.55));
+		background-color: var(--hl-bg, rgba(236, 122, 150, 0.14));
+	}
+}
+.slot-highlight {
+	animation: slot-highlight-pulse 1s ease-in-out 5;
+	border-radius: 0.75rem;
+}
+
+/* ─── Pricing card hover ─────────────────────────────── */
+.pricing-card {
+	transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.pricing-card:hover {
+	transform: translateY(-6px);
+	box-shadow:
+		0 12px 32px -4px rgba(0, 0, 0, 0.08),
+		0 0 0 1.5px rgba(236, 122, 150, 0.20),
+		0 0 24px -4px rgba(236, 122, 150, 0.12),
+		0 0 24px -4px rgba(177, 151, 252, 0.08);
+}
+.pricing-card-highlight:hover {
+	box-shadow:
+		0 16px 40px -4px rgba(0, 0, 0, 0.10),
+		0 0 0 2px rgba(236, 122, 150, 0.35),
+		0 0 32px -2px rgba(236, 122, 150, 0.20),
+		0 0 32px -4px rgba(177, 151, 252, 0.15);
+}
+
+/* ─── Scroll reveal ────────────────────────────────────── */
+.scroll-reveal {
+	opacity: 0;
+	transform: translateY(24px);
+	transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.scroll-reveal.revealed {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+/* ─── Navbar link animation ────────────────────────────── */
+.nav-link-anim {
+	position: relative;
+}
+.nav-link-anim::after {
+	content: '';
+	position: absolute;
+	bottom: 2px;
+	left: 50%;
+	width: 0;
+	height: 2px;
+	background: linear-gradient(to right, var(--color-blush-400), var(--color-lilac-400));
+	transition: width 0.3s ease, left 0.3s ease;
+	border-radius: 1px;
+}
+.nav-link-anim:hover::after,
+.nav-link-anim.active::after {
+	width: 60%;
+	left: 20%;
+}
+
+/* ─── Language toggle ──────────────────────────────────── */
+.lang-toggle {
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+.lang-toggle-active {
+	background-color: var(--color-blush-50);
+	color: var(--color-blush-700);
+	font-weight: 600;
+}
+
+/* ─── Button press ─────────────────────────────────────── */
+.btn-press {
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-press:active {
+	transform: scale(0.97);
+}
+
+/* ─── Badge wiggle on hover ────────────────────────────── */
+.badge-wiggle {
+	transition: transform 0.2s ease;
+}
+.badge-wiggle:hover {
+	animation: wiggle 0.4s ease;
+}
+@keyframes wiggle {
+	0%, 100% { transform: rotate(0deg); }
+	25% { transform: rotate(-3deg); }
+	75% { transform: rotate(3deg); }
+}
+
+/* ─── Reduced motion ───────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+	.scroll-reveal {
+		opacity: 1;
+		transform: none;
+	}
+}
