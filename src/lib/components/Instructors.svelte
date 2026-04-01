@@ -38,7 +38,7 @@
 			{@const isHighlighted = crosslink.highlightedInstructorId === featured.id}
 			<div
 				data-instructor-id={featured.id}
-				class="hover-glow mt-14 w-full overflow-hidden rounded-3xl border bg-white shadow-md transition-all duration-500 lg:flex
+				class="hover-glow mt-14 w-full overflow-hidden rounded-3xl border bg-white shadow-md transition-all duration-500 lg:flex lg:min-h-[520px]
 					{isHighlighted ? 'highlight-glow border-blush-300' : 'border-blush-100'}"
 				style={isHighlighted ? `--hl-color: ${featured.colorHex}55` : ''}
 				use:scrollReveal

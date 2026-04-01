@@ -9,7 +9,6 @@
 	import FAQ from '$lib/components/FAQ.svelte';
 	import Contact from '$lib/components/Contact.svelte';
 	import Footer from '$lib/components/Footer.svelte';
-	import WhatsAppButton from '$lib/components/WhatsAppButton.svelte';
 </script>
 
 <Navbar />
@@ -26,4 +25,3 @@
 </main>
 
 <Footer />
-<WhatsAppButton />

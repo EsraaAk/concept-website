@@ -1,5 +1,5 @@
 <script>
-	import { WHATSAPP_URL, PHONE_DISPLAY, EMAIL, INSTAGRAM, ADDRESS } from '$lib/data/site.js';
+	import { EMAIL, ADDRESS } from '$lib/data/site.js';
 	import { t } from '$lib/i18n/index.js';
 
 	const quickLinks = $derived([
@@ -19,8 +19,9 @@
 
 <svelte:window onkeydown={(e) => { if (e.key === 'Escape') { showPrivacy = false; showKvkk = false; } }} />
 
-<footer class="bg-gray-900 text-gray-300">
-	<div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+<div aria-hidden="true" class="h-32 bg-gradient-to-b from-white via-blush-100/70 to-[#201318]"></div>
+<footer class="bg-[#201318] text-gray-300">
+	<div class="mx-auto max-w-7xl px-4 pb-16 pt-2 sm:px-6 lg:px-8">
 		<div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
 			<div class="sm:col-span-2 lg:col-span-1">
 				<p class="text-white">
@@ -44,9 +45,7 @@
 			<div>
 				<h4 class="text-sm font-semibold uppercase tracking-wider text-white">{t('footer.contactTitle')}</h4>
 				<ul class="mt-4 space-y-2 text-sm text-gray-400">
-					<li><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-green-400">WhatsApp: {PHONE_DISPLAY}</a></li>
-					<li>{t('contact.email')}: {EMAIL}</li>
-					<li>Instagram: {INSTAGRAM}</li>
+					<li><a href="mailto:{EMAIL}" class="transition-colors hover:text-blush-300">{EMAIL}</a></li>
 					<li>{ADDRESS}</li>
 				</ul>
 			</div>
@@ -60,7 +59,7 @@
 			</div>
 		</div>
 
-		<div class="mt-12 border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+		<div class="mt-12 border-t border-white/10 pt-8 text-center text-sm text-gray-500">
 			<p>&copy; {new Date().getFullYear()} Aybike Pilates Studio. {t('footer.rights')}</p>
 		</div>
 	</div>

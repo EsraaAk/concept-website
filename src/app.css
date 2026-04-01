@@ -254,6 +254,24 @@ body {
 	75% { transform: rotate(3deg); }
 }
 
+/* ─── Gentle float (decorative pilates ring, etc.) ────────── */
+@keyframes float-gentle {
+	0%, 100% { transform: translateY(0px) rotate(0deg); }
+	50%       { transform: translateY(-7px) rotate(1.5deg); }
+}
+.float-gentle {
+	animation: float-gentle 7s ease-in-out infinite;
+}
+
+/* ─── Soft shimmer (quotes, subtle labels) ─────────────────── */
+@keyframes shimmer-soft {
+	0%, 100% { opacity: 0.45; }
+	50%       { opacity: 0.75; }
+}
+.shimmer-soft {
+	animation: shimmer-soft 5s ease-in-out infinite;
+}
+
 /* ─── Reduced motion ───────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
 	*,
@@ -266,5 +284,9 @@ body {
 	.scroll-reveal {
 		opacity: 1;
 		transform: none;
+	}
+	.float-gentle,
+	.shimmer-soft {
+		animation: none;
 	}
 }

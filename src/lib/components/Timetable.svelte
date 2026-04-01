@@ -1,5 +1,5 @@
 <script>
-	import { WHATSAPP_URL, schedule, days, instructorColors, instructors, titleToClassId, nameToInstructorId } from '$lib/data/site.js';
+	import { schedule, days, instructorColors, instructors, titleToClassId, nameToInstructorId } from '$lib/data/site.js';
 	import { t, tDay, tLevel, tScheduleTitle } from '$lib/i18n/index.js';
 	import { crosslink } from '$lib/stores/crosslink.svelte.js';
 	import { scrollReveal } from '$lib/actions/scrollReveal.js';
@@ -157,7 +157,7 @@
 		<div class="mx-auto mt-10 max-w-2xl rounded-2xl border border-blush-200/60 bg-blush-50/40 p-6 text-center" use:scrollReveal>
 			<p class="text-gray-700">
 				<span class="font-semibold">{t('schedule.privateNote1')}</span> {t('schedule.privateNote2')}
-				<a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" class="font-semibold text-green-600 underline decoration-green-300 underline-offset-2 hover:text-green-700">
+				<a href="#iletisim" class="font-semibold text-blush-600 underline decoration-blush-300 underline-offset-2 hover:text-blush-700">
 					{t('schedule.privateNoteLink')}
 				</a>.
 			</p>

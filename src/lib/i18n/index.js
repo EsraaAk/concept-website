@@ -20,7 +20,7 @@ const ui = {
 			title2: 'Daha sakin bir zihin.',
 			subtitle:
 				'Reformer ve mat pilates ile küçük gruplarda, size özel bir yaklaşımla bedeninizi güçlendirin. Deneyimli eğitmen kadromuzla huzurlu bir stüdyo deneyimi.',
-			ctaWhatsApp: "WhatsApp'tan Yaz",
+			ctaContact: 'İletişime Geçin',
 			ctaClasses: 'Dersleri Gör',
 			trust1: 'Maks. 6 kişilik gruplar',
 			trust2: '4 uzman eğitmen',
@@ -72,7 +72,7 @@ const ui = {
 			closed: 'Kapalı',
 			privateNote1: 'Birebir dersler',
 			privateNote2: 'randevu ile planlanır — uygun saatler için',
-			privateNoteLink: "WhatsApp'tan yazabilirsiniz",
+			privateNoteLink: 'bizimle iletişime geçebilirsiniz',
 			viewInstructor: 'eğitmen detayını gör'
 		},
 		pricing: {
@@ -94,28 +94,24 @@ const ui = {
 		contact: {
 			label: 'İletişim',
 			title: 'Bizimle İletişime Geçin',
-			subtitle: 'Sorularınız için WhatsApp üzerinden hızlıca ulaşabilirsiniz.',
-			formTitle: 'WhatsApp ile Mesaj Gönderin',
-			formSubtitle: "Formu doldurun, WhatsApp'ta hazır mesaj açılsın.",
+			subtitle: 'Sorularınız için bize e-posta gönderin; en kısa sürede yanıt veririz.',
+			formTitle: 'Mesaj Gönderin',
+			formSubtitle: 'Formu doldurun, e-posta ile iletişime geçelim.',
 			nameLabel: 'Ad Soyad',
 			namePlaceholder: 'Adınız Soyadınız',
-			contactLabel: 'Telefon veya E-posta',
-			contactPlaceholder: '05XX XXX XX XX veya email@ornek.com',
+			contactLabel: 'E-posta Adresiniz',
+			contactPlaceholder: 'email@ornek.com',
 			serviceLabel: 'İlgilendiğiniz Ders',
 			servicePlaceholder: 'Seçiniz...',
 			messageLabel: 'Mesaj',
 			messagePlaceholder: 'Sormak istediğiniz bir şey var mı?',
-			submit: "WhatsApp'tan Gönder",
-			success: 'WhatsApp açılıyor...',
+			submit: 'E-posta Gönder',
+			success: 'E-posta uygulamanız açılıyor…',
 			demo: 'Bu site demo amaçlıdır.',
 			required: '*',
-			whatsapp: 'WhatsApp',
-			instagram: 'Instagram',
 			email: 'E-posta',
-			address: 'Adres',
-			map: 'Harita (Google Maps Embed)',
-			whatsappMsg:
-				'Merhaba Aybike Pilates Studio, ben {name}. {service} hakkında bilgi almak istiyorum. İletişim: {contact}. {message}'
+			address: 'Konum',
+			map: 'Harita (Google Maps Embed)'
 		},
 		footer: {
 			desc: "Ataşehir, İstanbul'da reformer, mat, hamile ve aerial pilates dersleri. Küçük gruplar, kişiye özel yaklaşım.",
@@ -139,7 +135,6 @@ const ui = {
 				'(Bu bir placeholder metindir. Profesyonel hukuki danışmanlık ile güncellenmelidir.)',
 			close: 'Kapat'
 		},
-		whatsappBtn: 'WhatsApp ile iletişime geçin'
 	},
 	en: {
 		nav: {
@@ -159,7 +154,7 @@ const ui = {
 			title2: 'A calmer mind.',
 			subtitle:
 				'Strengthen your body with reformer and mat pilates in small groups, with a personalized approach. A serene studio experience with our expert instructors.',
-			ctaWhatsApp: 'Message on WhatsApp',
+			ctaContact: 'Get In Touch',
 			ctaClasses: 'View Classes',
 			trust1: 'Max 6 per group',
 			trust2: '4 expert instructors',
@@ -211,7 +206,7 @@ const ui = {
 			closed: 'Closed',
 			privateNote1: 'Private lessons',
 			privateNote2: 'are scheduled by appointment — for available times,',
-			privateNoteLink: 'message us on WhatsApp',
+			privateNoteLink: 'contact us',
 			viewInstructor: 'view instructor details'
 		},
 		pricing: {
@@ -232,28 +227,24 @@ const ui = {
 		contact: {
 			label: 'Contact',
 			title: 'Get In Touch',
-			subtitle: 'Reach us quickly via WhatsApp for your questions.',
-			formTitle: 'Send a Message via WhatsApp',
-			formSubtitle: 'Fill out the form, a ready message opens in WhatsApp.',
+			subtitle: 'Send us an email with your questions and we will get back to you promptly.',
+			formTitle: 'Send a Message',
+			formSubtitle: 'Fill out the form and we will reply by email.',
 			nameLabel: 'Full Name',
 			namePlaceholder: 'Your Name',
-			contactLabel: 'Phone or Email',
-			contactPlaceholder: 'Phone number or email@example.com',
+			contactLabel: 'Your Email Address',
+			contactPlaceholder: 'email@example.com',
 			serviceLabel: 'Class of Interest',
 			servicePlaceholder: 'Select...',
 			messageLabel: 'Message',
 			messagePlaceholder: 'Have any questions?',
-			submit: 'Send via WhatsApp',
-			success: 'Opening WhatsApp...',
+			submit: 'Send Email',
+			success: 'Opening your email app…',
 			demo: 'This is a demo site.',
 			required: '*',
-			whatsapp: 'WhatsApp',
-			instagram: 'Instagram',
 			email: 'Email',
-			address: 'Address',
-			map: 'Map (Google Maps Embed)',
-			whatsappMsg:
-				'Hello Aybike Pilates Studio, I am {name}. I would like to learn more about {service}. Contact: {contact}. {message}'
+			address: 'Location',
+			map: 'Map (Google Maps Embed)'
 		},
 		footer: {
 			desc: 'Reformer, mat, prenatal, and aerial pilates classes in Ataşehir, Istanbul. Small groups, personalized approach.',
@@ -277,7 +268,6 @@ const ui = {
 				'(This is placeholder text. Should be updated with professional legal consultation.)',
 			close: 'Close'
 		},
-		whatsappBtn: 'Contact us on WhatsApp'
 	}
 };
 
