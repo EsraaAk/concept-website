@@ -50,6 +50,18 @@ If this were a real project, the next steps would be:
 
 ---
 
+## Screenshots
+
+![Homepage](assets/home.png)
+
+![Classes](assets/classes.png)
+
+![Schedule](assets/schedule.png)
+
+![Contact](assets/contact.png)
+
+---
+
 ## Run locally
 
 ```bash
